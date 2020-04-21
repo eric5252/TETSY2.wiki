@@ -1,0 +1,37 @@
+`
+User Table
+`
+
+|Column Name    | Data Type     | Details |
+| ------------- |:-------------:| -----:|
+|    ID         | integer       | not null, primary key |
+|    username   | string        | not null, indexed, unique|
+|    email      | string        | not null, indexed, unique|
+|password_digest| string.       | not null|
+|session_token  | string        | not null, indexed, unique|
+
+
+`
+Item Table
+`
+
+|Column Name    | Data Type     | Details |
+| ------------- |:-------------:| -----:|
+|    ID         | integer       | not null, primary key |
+|    name       | string        | not null|
+|    user_id    | integer       | not null, indexed ,foreign key|
+|   review_id   | integer       | not null, indexed ,foreign key|
+
+user_id references users
+index on user_id
+
+`
+Review Table
+`
+
+|Column Name    | Data Type     | Details |
+| ------------- |:-------------:| -----:|
+|    ID         | integer       | not null, primary key |
+|    user_id    | integer       | not null,  indexed ,foreign key|
+|   review_id   | integer       | not null, indexed ,foreign key|
+
