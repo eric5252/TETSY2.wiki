@@ -19,6 +19,7 @@ Item Table
 | ------------- |:-------------:| -----:|
 |    ID         | integer       | not null, primary key |
 |    name       | string        | not null|
+| description   | string        | not null|
 |    user_id    | integer       | not null, indexed ,foreign key|
 |   review_id   | integer       | not null, indexed ,foreign key|
 
