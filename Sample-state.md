@@ -1,56 +1,41 @@
+
 {
   entities: {
-    chirps: {
+    items: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        description: "Best Sell",
         userId: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        description: "Most Discount",
         userId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+        description: "No.1 Pick",
         userId: 11,
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        username: "eric1",
+               
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
+        username: "eric2",
        
       }
-    },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
     }
-  },
+  }
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    login: ["Incorrect username/password"],
+    Item: ["Please describe your item"],
+  }
 }
