@@ -21,9 +21,8 @@
     users: {
       11: {
         id: 11,
-        username: "eric1"
-               
-      },
+        username: "eric1"          
+      }
       25: {
         id: 25,
         username: "eric2"
