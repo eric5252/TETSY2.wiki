@@ -9,3 +9,8 @@ Welcome to the TETSY wiki!
 [Sample](https://github.com/eric5252/TETSY/wiki/Sample-state)
 
 
+[Frontend](https://github.com/eric5252/TETSY/wiki/frontend-routes)
+
+
+[Backend] (https://github.com/eric5252/TETSY/wiki/Backend-Routes)
+
