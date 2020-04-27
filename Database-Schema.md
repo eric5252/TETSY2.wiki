@@ -12,7 +12,7 @@ User Table
 
 
 `
-Item Table
+Product Table
 `
 
 |Column Name    | Data Type     | Details |
@@ -34,5 +34,5 @@ Review Table
 | ------------- |:-------------:| -----:|
 |    ID         | integer       | not null, primary key |
 |    user_id    | integer       | not null,  indexed ,foreign key|
-|   review_id   | integer       | not null, indexed ,foreign key|
+|    review_id  | integer       | not null, indexed ,foreign key|
 
