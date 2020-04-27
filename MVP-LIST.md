@@ -1,4 +1,4 @@
-1.###  New account creation, login, and guest/demo login
+1. ###  New account creation, login, and guest/demo login
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
 2. ### A production README (NB: check out the sample production README)
