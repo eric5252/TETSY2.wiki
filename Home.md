@@ -14,3 +14,5 @@ Welcome to the TETSY wiki!
 
 [Backend](https://github.com/eric5252/TETSY/wiki/Backend-Routes)
 
+[MVP list](https://github.com/eric5252/TETSY/wiki/MVP-LIST)
+
