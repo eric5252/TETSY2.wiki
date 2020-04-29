@@ -22,9 +22,11 @@ Product Table
 | description   | string        | not null|
 |    user_id    | integer       | not null, indexed ,foreign key|
 |   review_id   | integer       | not null, indexed ,foreign key|
-|  categorie_id | integer       | not null, indexed ,foreign key|
+|  categories_id | integer       | not null, indexed ,foreign key|
 
 user_id references users
+
+categories_id references categories
 
 index on user_id
 
@@ -43,5 +45,11 @@ user_id references users
 product_id references products
 
 `
-Categorie Table
+Categories Table
 `
+
+|Column Name    | Data Type     | Details |
+| ------------- |:-------------:| -----:|
+|    id         | integer       | not null, primary key |
+|    user_id    | integer       | not null,  indexed ,foreign key|
+|    product_id  | integer       | not null, indexed ,foreign key|
